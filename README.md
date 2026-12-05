@@ -28,6 +28,8 @@ python -m http.server 8000
 
 Then visit <http://localhost:8000>. Serving from the project root keeps the page and asset paths working as intended.
 
+**Live Preview :** <https://arbat1004.github.io/hakuna-matata-fragrance/>
+
 ## Project structure
 
 - `index.html` — entry page and redirect to the account flow
